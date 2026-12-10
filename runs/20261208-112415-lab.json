@@ -1,0 +1,50 @@
+{
+  "set": "lab",
+  "configs": {
+    "rerank_t06": {
+      "use_subjects": false,
+      "retrieve_n": 10,
+      "cut": "threshold",
+      "min_score": 0.6,
+      "top_k": 3
+    }
+  },
+  "results": {
+    "rerank_t06": [
+      {
+        "id": "SEV_3YR",
+        "caller": "E001",
+        "audience": "employee",
+        "subjects": null,
+        "chunks": [
+          {
+            "label": "handbook/severance.md #3",
+            "score": 0.9
+          },
+          {
+            "label": "handbook/severance.md #2",
+            "score": 0.7
+          },
+          {
+            "label": "handbook/severance.md #4",
+            "score": 0.7
+          }
+        ],
+        "answer": "You would receive 10 weeks of severance pay: 4 weeks as the base amount plus 2 weeks for each of your 3 completed years of service [handbook/severance.md #3]. This is calculated using your regular base pay, measured from your most recent full-time employee start date through your last paid day [handbook/severance.md #4].",
+        "n_chunks": 3,
+        "seconds": 17.84847962501226,
+        "calls": 3,
+        "tokens": 2948,
+        "right_doc": 1.0,
+        "faithfulness": 1.0,
+        "context_relevance": 1.0,
+        "context_recall": 1.0,
+        "completeness": 0.75,
+        "correctness": 1.0,
+        "citations": 1.0,
+        "refusal_ok": null,
+        "invented_citations": []
+      }
+    ]
+  }
+}

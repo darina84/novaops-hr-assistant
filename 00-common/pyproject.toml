@@ -1,0 +1,17 @@
+# This folder is the lesson's model plumbing: every lab imports these modules
+# (`from llm import call_llm`). requirements.txt installs the folder into the
+# virtualenv in editable mode: nothing is copied, so an edit here applies at once.
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aie-common"
+version = "1.0.0"
+# MCP's SDK. Not used by the labs: LiteLLM 1.106+ imports it on every call with
+# tools=, and the call fails without it (measured 2026-10-29). 2.x, because 1.x
+# lacks a class LiteLLM imports.
+dependencies = ["litellm>=1.100,<2", "mcp>=2.3,<3", "pydantic>=2", "python-dotenv", "tenacity"]
+
+[tool.hatch.build.targets.wheel]
+only-include = ["llm.py", "providers.py", "embeddings.py"]

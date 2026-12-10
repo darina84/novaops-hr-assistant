@@ -1,0 +1,429 @@
+{
+  "contracts/aws_cloud_services_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/bamboohr_hris_agreement.md": [
+    "vendor_contracts_and_procurement",
+    "security_and_compliance",
+    "system_access_and_accounts"
+  ],
+  "contracts/cloudbackup_services_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/datadog_observability_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/deel_payroll_services_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/figma_design_license.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/github_enterprise_license.md": [
+    "vendor_contracts_and_procurement",
+    "security_and_compliance",
+    "system_access_and_accounts"
+  ],
+  "contracts/jira_cloud_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/laptop_supplier_equipment_agreement.md": [
+    "vendor_contracts_and_procurement",
+    "devices_and_equipment"
+  ],
+  "contracts/mailguard_security_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/miro_collaboration_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/mobile_provider_support_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/notion_workspace_agreement.md": [
+    "vendor_contracts_and_procurement",
+    "system_access_and_accounts"
+  ],
+  "contracts/okta_identity_service_agreement.md": [
+    "security_and_compliance",
+    "vendor_contracts_and_procurement",
+    "system_access_and_accounts"
+  ],
+  "contracts/salesforce_subscription_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/securesign_esignature_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/slack_business_subscription.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/supportdesk_service_agreement.md": [
+    "vendor_contracts_and_procurement",
+    "system_access_and_accounts"
+  ],
+  "contracts/webex_vendor_agreement.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "contracts/zoominfo_data_subscription.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "employment/alex_kim_contractor_statement_of_work.md": [
+    "employee_records",
+    "system_access_and_accounts"
+  ],
+  "employment/ben_walker_offer_letter.md": [
+    "employee_records"
+  ],
+  "employment/ben_walker_preboarding_summary.md": [
+    "hiring_and_onboarding"
+  ],
+  "employment/contractor_access_addendum.md": [
+    "system_access_and_accounts",
+    "employee_records"
+  ],
+  "employment/daniel_levi_employment_summary.md": [
+    "employee_records",
+    "system_access_and_accounts"
+  ],
+  "employment/emma_wilson_executive_approval_profile.md": [
+    "employee_records",
+    "system_access_and_accounts"
+  ],
+  "employment/equipment_responsibility_form.md": [
+    "devices_and_equipment",
+    "severance_and_termination"
+  ],
+  "employment/liam_oconnor_manager_approval_profile.md": [
+    "system_access_and_accounts",
+    "employee_records"
+  ],
+  "employment/maya_cohen_offer_letter.md": [
+    "hiring_and_onboarding",
+    "system_access_and_accounts",
+    "devices_and_equipment"
+  ],
+  "employment/maya_cohen_onboarding_summary.md": [
+    "hiring_and_onboarding",
+    "system_access_and_accounts",
+    "devices_and_equipment"
+  ],
+  "employment/noam_sharon_remote_work_addendum.md": [
+    "employee_records",
+    "devices_and_equipment",
+    "company_culture_and_norms"
+  ],
+  "employment/priya_raman_contractor_statement_of_work.md": [
+    "employee_records",
+    "system_access_and_accounts",
+    "security_and_compliance",
+    "devices_and_equipment"
+  ],
+  "employment/rachel_green_sales_access_profile.md": [
+    "system_access_and_accounts",
+    "employee_records"
+  ],
+  "employment/rachel_stein_customer_success_access_profile.md": [
+    "system_access_and_accounts",
+    "vendor_contracts_and_procurement"
+  ],
+  "employment/sara_ben_david_hr_access_profile.md": [
+    "system_access_and_accounts",
+    "employee_records"
+  ],
+  "employment/sara_cohen_hr_onboarding_delegation.md": [
+    "hiring_and_onboarding",
+    "system_access_and_accounts"
+  ],
+  "employment/yael_romano_manager_approval_profile.md": [
+    "employee_records",
+    "system_access_and_accounts"
+  ],
+  "handbook/benefits-and-perks.md": [
+    "pay_and_benefits",
+    "time_off_and_leave",
+    "company_culture_and_norms",
+    "devices_and_equipment"
+  ],
+  "handbook/getting-started.md": [
+    "system_access_and_accounts",
+    "devices_and_equipment",
+    "hiring_and_onboarding",
+    "company_culture_and_norms",
+    "security_and_compliance",
+    "employee_records"
+  ],
+  "handbook/how-we-work.md": [
+    "company_culture_and_norms",
+    "system_access_and_accounts"
+  ],
+  "handbook/making-a-career.md": [
+    "careers_titles_and_promotions",
+    "performance_and_feedback"
+  ],
+  "handbook/managing-work-devices.md": [
+    "devices_and_equipment",
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "handbook/moonlighting.md": [
+    "security_and_compliance",
+    "company_culture_and_norms"
+  ],
+  "handbook/our-internal-systems.md": [
+    "system_access_and_accounts",
+    "security_and_compliance",
+    "vendor_contracts_and_procurement",
+    "employee_records"
+  ],
+  "handbook/our-rituals.md": [
+    "company_culture_and_norms",
+    "hiring_and_onboarding",
+    "system_access_and_accounts"
+  ],
+  "handbook/severance.md": [
+    "severance_and_termination"
+  ],
+  "handbook/stateFMLA.md": [
+    "time_off_and_leave"
+  ],
+  "handbook/titles-for-QA.md": [
+    "careers_titles_and_promotions",
+    "company_culture_and_norms",
+    "system_access_and_accounts"
+  ],
+  "handbook/titles-for-designers.md": [
+    "careers_titles_and_promotions",
+    "company_culture_and_norms",
+    "system_access_and_accounts"
+  ],
+  "handbook/titles-for-ops.md": [
+    "careers_titles_and_promotions",
+    "company_culture_and_norms",
+    "system_access_and_accounts"
+  ],
+  "handbook/titles-for-programmers.md": [
+    "careers_titles_and_promotions",
+    "company_culture_and_norms"
+  ],
+  "handbook/titles-for-support.md": [
+    "careers_titles_and_promotions",
+    "company_culture_and_norms",
+    "system_access_and_accounts"
+  ],
+  "internal_memos/contract_owner_cleanup_memo.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "internal_memos/new_salesforce_access_rules.md": [
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "internal_memos/remote_equipment_budget_update.md": [
+    "devices_and_equipment"
+  ],
+  "internal_memos/saas_renewal_freeze_q3.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "internal_memos/security_review_update.md": [
+    "security_and_compliance",
+    "vendor_contracts_and_procurement"
+  ],
+  "internal_memos/webex_license_cleanup_memo.md": [
+    "system_access_and_accounts",
+    "vendor_contracts_and_procurement"
+  ],
+  "it_kb/aws_console_access.md": [
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "it_kb/datadog_access.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/email_security_alert.md": [
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "it_kb/github_access_for_contractors.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/jira_project_access.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/laptop_provisioning.md": [
+    "devices_and_equipment"
+  ],
+  "it_kb/mfa_reset.md": [
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "it_kb/notion_access.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/okta_device_change.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/password_reset.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/salesforce_access_request.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/slack_onboarding.md": [
+    "system_access_and_accounts",
+    "hiring_and_onboarding"
+  ],
+  "it_kb/vpn_access.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/webex_license_assignment.md": [
+    "system_access_and_accounts"
+  ],
+  "it_kb/webex_login_issue.md": [
+    "system_access_and_accounts"
+  ],
+  "manager_playbook/1-1s.md": [
+    "managing_people"
+  ],
+  "manager_playbook/README.md": [
+    "managing_people",
+    "hiring_and_onboarding",
+    "performance_and_feedback",
+    "careers_titles_and_promotions",
+    "company_culture_and_norms",
+    "severance_and_termination"
+  ],
+  "manager_playbook/boundaries.md": [
+    "managing_people",
+    "company_culture_and_norms",
+    "security_and_compliance",
+    "time_off_and_leave"
+  ],
+  "manager_playbook/coaching.md": [
+    "performance_and_feedback",
+    "managing_people"
+  ],
+  "manager_playbook/conclusion.md": [
+    "managing_people",
+    "performance_and_feedback",
+    "hiring_and_onboarding",
+    "careers_titles_and_promotions",
+    "company_culture_and_norms",
+    "severance_and_termination"
+  ],
+  "manager_playbook/fundamental-resources.md": [
+    "hiring_and_onboarding",
+    "performance_and_feedback",
+    "managing_people",
+    "time_off_and_leave",
+    "pay_and_benefits",
+    "careers_titles_and_promotions",
+    "severance_and_termination",
+    "company_culture_and_norms",
+    "devices_and_equipment",
+    "system_access_and_accounts",
+    "security_and_compliance",
+    "vendor_contracts_and_procurement",
+    "employee_records"
+  ],
+  "manager_playbook/giving-feedback.md": [
+    "performance_and_feedback",
+    "managing_people"
+  ],
+  "manager_playbook/hiring.md": [
+    "hiring_and_onboarding",
+    "system_access_and_accounts",
+    "vendor_contracts_and_procurement",
+    "pay_and_benefits",
+    "company_culture_and_norms",
+    "managing_people",
+    "security_and_compliance"
+  ],
+  "manager_playbook/manager-standards.md": [
+    "managing_people"
+  ],
+  "manager_playbook/multiplier-managers.md": [
+    "managing_people",
+    "company_culture_and_norms",
+    "performance_and_feedback"
+  ],
+  "manager_playbook/navigating-difficult-conversations.md": [
+    "managing_people"
+  ],
+  "manager_playbook/onboarding.md": [
+    "hiring_and_onboarding",
+    "system_access_and_accounts",
+    "devices_and_equipment"
+  ],
+  "manager_playbook/performance-management-model.md": [
+    "performance_and_feedback",
+    "careers_titles_and_promotions",
+    "managing_people"
+  ],
+  "manager_playbook/performance-reviews.md": [
+    "performance_and_feedback"
+  ],
+  "manager_playbook/promotion.md": [
+    "careers_titles_and_promotions",
+    "performance_and_feedback",
+    "managing_people"
+  ],
+  "manager_playbook/recognition.md": [
+    "performance_and_feedback",
+    "managing_people",
+    "company_culture_and_norms",
+    "pay_and_benefits"
+  ],
+  "manager_playbook/underperformance-and-terminations.md": [
+    "performance_and_feedback",
+    "severance_and_termination"
+  ],
+  "policies/acceptable_use_policy.md": [
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "policies/access_management_policy.md": [
+    "system_access_and_accounts",
+    "vendor_contracts_and_procurement",
+    "security_and_compliance"
+  ],
+  "policies/contract_renewal_policy.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "policies/data_access_policy.md": [
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "policies/equipment_policy.md": [
+    "devices_and_equipment"
+  ],
+  "policies/expense_policy.md": [
+    "pay_and_benefits",
+    "devices_and_equipment",
+    "vendor_contracts_and_procurement"
+  ],
+  "policies/it_support_policy.md": [
+    "system_access_and_accounts"
+  ],
+  "policies/offboarding_policy.md": [
+    "severance_and_termination",
+    "system_access_and_accounts",
+    "devices_and_equipment"
+  ],
+  "policies/onboarding_policy.md": [
+    "hiring_and_onboarding",
+    "system_access_and_accounts"
+  ],
+  "policies/remote_work_policy.md": [
+    "company_culture_and_norms",
+    "devices_and_equipment",
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ],
+  "policies/saas_procurement_policy.md": [
+    "vendor_contracts_and_procurement"
+  ],
+  "policies/security_and_mfa_policy.md": [
+    "system_access_and_accounts",
+    "security_and_compliance"
+  ]
+}

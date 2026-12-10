@@ -1,0 +1,15 @@
+# Secrets: the .env lives in the folder above (shared by every lesson); never commit one here.
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/

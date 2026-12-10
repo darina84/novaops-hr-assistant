@@ -1,0 +1,8 @@
+{"id": "HIRE_CS", "question": "I'm hiring a Customer Success Specialist who starts next month. What do I need to sort out with IT before their first day?", "audience": "manager", "sources": ["webex_license_cleanup_memo.md", "new_salesforce_access_rules.md"]}
+{"id": "BAMBOO_RENEW", "question": "We're about to renew BambooHR. What has to happen before we sign?", "audience": "manager", "sources": ["security_review_update.md"]}
+{"id": "DATADOG_EXPAND", "question": "Our Datadog contract is growing with more hosts this year. Anything special before we expand it?", "audience": "manager", "sources": ["security_review_update.md"]}
+{"id": "SUPPORTDESK_OWNER", "question": "Which department owns the SupportDesk contract?", "audience": "employee", "sources": ["contract_owner_cleanup_memo.md"]}
+{"id": "RACHEL_WEBEX", "question": "Rachel Stein joined Customer Success and still can't use Webex. Why, and what happens next?", "audience": "employee", "sources": ["webex_license_cleanup_memo.md"]}
+{"id": "FINANCE_SF", "question": "Can someone on my Finance team get a Salesforce login?", "audience": "manager", "sources": ["new_salesforce_access_rules.md"]}
+{"id": "SAAS_9K", "question": "My team wants more seats on a SaaS tool, about $9,000 a year extra. Who has to approve it?", "audience": "manager", "sources": ["saas_renewal_freeze_q3.md"]}
+{"id": "HYBRID_EQUIP", "question": "I'm a hybrid Customer Success Manager on video calls all day. What equipment can I get for home?", "audience": "employee", "sources": ["remote_equipment_budget_update.md"]}

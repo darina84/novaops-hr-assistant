@@ -1,0 +1,33 @@
+# NovaOps HR assistant — retrieval tool dependencies (from the Lesson 7 lab).
+# Install from this folder, inside the project venv:
+#   pip install -r requirements.txt
+
+# LiteLLM — one call shape for every provider: the chat model (answers, the
+# subject tagger and planner, the reranker, the judges — through llm.py's Router)
+# and the embedding model (client.py). Verified on 1.100.
+litellm>=1.100,<2
+
+# MCP's SDK. Not used by this lab: LiteLLM 1.106+ imports it on every call with
+# tools=, and the call fails without it (measured 2026-10-29). 2.x, because 1.x
+# lacks a class LiteLLM imports.
+mcp>=2.3,<3
+
+# Loads variables from the repo-root .env into os.environ.
+python-dotenv
+
+# Retry policy — llm.py retries when every provider failed.
+tenacity
+
+# OpenSearch Python client. Talks to Amazon OpenSearch Serverless over HTTPS and
+# ships AWSV4SignerAuth for SigV4 request signing — so no separate signing lib is
+# needed.
+opensearch-py
+
+# AWS SDK — signs the OpenSearch requests (and resolves the collection's
+# endpoint); LiteLLM also uses it to reach Bedrock, the optional provider.
+boto3
+
+# The lesson's model plumbing (00-common/: llm.py, providers.py, ...), installed so
+# every lab folder can import it. Run pip from this folder (setup.sh does); the
+# --config-settings part needs pip 23.1+ and lets editors find the modules.
+-e ./00-common --config-settings editable_mode=compat

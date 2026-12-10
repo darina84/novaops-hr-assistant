@@ -1,0 +1,142 @@
+[
+ {
+  "employee_id": "E001",
+  "full_name": "Maya Cohen",
+  "role": "Customer Success Manager",
+  "manager_id": "E018",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E002",
+  "full_name": "Daniel Levi",
+  "role": "Backend Engineer",
+  "manager_id": "E013",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E003",
+  "full_name": "Noam Sharon",
+  "role": "Product Manager",
+  "manager_id": "E018",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E004",
+  "full_name": "Sara Ben-David",
+  "role": "People Operations Lead",
+  "manager_id": "E013",
+  "user_group_id": "UG_HR"
+ },
+ {
+  "employee_id": "E005",
+  "full_name": "Sara Cohen",
+  "role": "HR Generalist",
+  "manager_id": "E004",
+  "user_group_id": "UG_HR"
+ },
+ {
+  "employee_id": "E006",
+  "full_name": "Amir Haddad",
+  "role": "IT Manager",
+  "manager_id": "E013",
+  "user_group_id": "UG_IT"
+ },
+ {
+  "employee_id": "E007",
+  "full_name": "Lina Novak",
+  "role": "IT Support Specialist",
+  "manager_id": "E006",
+  "user_group_id": "UG_IT"
+ },
+ {
+  "employee_id": "E008",
+  "full_name": "Omar Weiss",
+  "role": "Systems Administrator",
+  "manager_id": "E006",
+  "user_group_id": "UG_IT"
+ },
+ {
+  "employee_id": "E009",
+  "full_name": "Rachel Green",
+  "role": "Account Executive",
+  "manager_id": "E012",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E010",
+  "full_name": "Rachel Stein",
+  "role": "Customer Success Specialist",
+  "manager_id": "E018",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E011",
+  "full_name": "Tom Baker",
+  "role": "Finance Controller",
+  "manager_id": "E013",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E012",
+  "full_name": "Liam Oconnor",
+  "role": "Sales Manager",
+  "manager_id": "E013",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E013",
+  "full_name": "Emma Wilson",
+  "role": "COO",
+  "manager_id": null,
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E014",
+  "full_name": "Priya Raman",
+  "role": "Frontend Contractor",
+  "manager_id": "E013",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E015",
+  "full_name": "Alex Kim",
+  "role": "Data Integration Contractor",
+  "manager_id": "E013",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E016",
+  "full_name": "David Miller",
+  "role": "Product Designer",
+  "manager_id": "E013",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E017",
+  "full_name": "Daniel Cohen",
+  "role": "Sales Operations Specialist",
+  "manager_id": "E012",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E018",
+  "full_name": "Yael Romano",
+  "role": "Customer Success Director",
+  "manager_id": "E013",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E019",
+  "full_name": "Ben Walker",
+  "role": "Sales Development Representative",
+  "manager_id": "E012",
+  "user_group_id": "UG_REGULAR"
+ },
+ {
+  "employee_id": "E020",
+  "full_name": "Maya Rosen",
+  "role": "HR Coordinator",
+  "manager_id": "E004",
+  "user_group_id": "UG_HR"
+ }
+]
